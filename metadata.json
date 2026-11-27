@@ -1,0 +1,10 @@
+{
+  "name": "Daisybell-Amazon Lex测试台",
+  "description": "基于 Amazon Connect 引擎的浅绿现代 IM 风格实时语音通话监控与 Amazon Lex 对话转写测试台。",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
